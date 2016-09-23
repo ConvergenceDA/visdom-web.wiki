@@ -6,4 +6,4 @@ Welcome to the visdom-web wiki!
 
 [Load shape query syntax](Load shape query syntax)
 
-[MDA (Meter Data Analytics) JavaScript](MDA (Meter Data Analytics) JavaScript)
+[MDA (Meter Data Analytics) JavaScript](https://github.com/ConvergenceDA/visdom-web/blob/master/static/js/README.md)
