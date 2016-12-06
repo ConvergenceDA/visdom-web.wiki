@@ -6,5 +6,5 @@ You can retrieve the data by calling `/query/shape?/s/<source>/<sort_type>/<topN
 
 For example, 
 
-1. [↪](http://localhost:8080/query/shape?/s/basics/members/25/f/kw.mean|>4) `/query/shape?/s/basics/members/25/f/kw.mean|>4` retrieves the top 25 shapes for households with kw.mean > 4, sorted by membership counts
+1. [↪](http://localhost:8080/query/shape?/s/basics/members/25/f/kw_mean>4) `/query/shape?/s/basics/members/25/f/kw_mean>4` retrieves the top 25 shapes for households with kw_mean > 4, sorted by membership counts
 2. [↪](http://localhost:8080/query/shape?/s/basics/kwh/9) `/query/shape?/s/basics/kwh/9` retrieves the top 9 shapes for all customers by kwh totals
