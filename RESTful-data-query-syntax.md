@@ -42,7 +42,7 @@ values are also returned)
 
 ## Data source info
 
-A call to `/query/sources` will return the list of available data sources. 
+A call to [↪](http://localhost:8080/query/sources) `/query/sources` will return the list of available data sources. 
 The returned object is a map whose keys are the names of the sources and whose values are as follows:
 
 * `public` is a boolean indicating whether the data source is meant to be directly queried and only public sources are returned here.
